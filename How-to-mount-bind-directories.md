@@ -13,5 +13,5 @@ by default UID 1000 user is created. sys admin needs to change the ownership of 
 `chown -R 1000`
 
 # Remove mount and folder
-1. unmount bind folder: `unmount target_folder`
+1. unmount bind folder: `umount target_folder`
 2. delete target folder: `rm -rf target_folder`
